@@ -1,5 +1,5 @@
 {
-  "data": "2026-11-28T00:44:46+00:00",
+  "data": "2026-11-30T16:27:58+00:00",
   "fontes": [
     {
       "fonte": "xunta",
@@ -42,21 +42,15 @@
     }
   ],
   "xeradas": [
-    "sobreira-de-siador",
-    "sobreira-do-pazo-de-valinas"
+    "sobreira-de-siador"
   ],
-  "publicadas": [],
-  "retidas": [
-    {
-      "slug": "sobreira-de-siador",
-      "motivos": [
-        "primeira frase repetida con sobreira-da-peneda"
-      ]
-    }
+  "publicadas": [
+    "sobreira-de-siador"
   ],
+  "retidas": [],
   "erros": [],
   "sitio": {
-    "paxinas": 5,
-    "no_mapa": 38
+    "paxinas": 6,
+    "no_mapa": 39
   }
 }
